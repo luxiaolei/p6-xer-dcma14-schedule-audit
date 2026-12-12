@@ -2,7 +2,7 @@
 
 A field-tested engineering checklist for project controls engineers, construction schedulers, and forensic claims analysts auditing Primavera P6 `.xer` and Microsoft Project `.xml` schedules against the Defense Contract Management Agency (DCMA) 14-Point Schedule Assessment.
 
-Never upload proprietary construction baselines, owner milestone dates, subcontractor rates, or claim delay schedules to third-party web viewers just to run a DCMA health check or compare updates. You can parse `.xer` and `.xml` schedules, score all 14 DCMA metrics, and run Baseline-vs-Update variance diffs locally in browser RAM at **[audit.intellifin.org/xer](https://audit.intellifin.org/xer/?utm_source=github&utm_medium=checklist)** (zero bytes uploaded, verifiable in browser DevTools).
+Never upload proprietary construction baselines, owner milestone dates, subcontractor rates, or claim delay schedules to third-party web viewers just to run a DCMA health check or compare updates. You can parse `.xer` and `.xml` schedules, score all 14 DCMA metrics, and run Baseline-vs-Update variance diffs locally in browser RAM at **[wisebase.si/xer](https://wisebase.si/xer/?utm_source=github&utm_medium=checklist)** (zero bytes uploaded, verifiable in browser DevTools).
 
 ---
 
@@ -107,4 +107,4 @@ print(f"HardConstraints={len(hard_cstr)} NegativeFloat={len(neg_float)}")
 
 ## Live Browser Workbench (Zero Upload)
 
-Parse Primavera P6 `.xer` and MS Project `.xml` schedules locally in your browser, generate a full DCMA 14-Point scorecard, inspect Baseline-vs-Update variance diffs, and export CSV/JSON audit reports at **[https://audit.intellifin.org/xer/](https://audit.intellifin.org/xer/?utm_source=github&utm_medium=checklist)**.
+Parse Primavera P6 `.xer` and MS Project `.xml` schedules locally in your browser, generate a full DCMA 14-Point scorecard, inspect Baseline-vs-Update variance diffs, and export CSV/JSON audit reports at **[https://wisebase.si/xer/](https://wisebase.si/xer/?utm_source=github&utm_medium=checklist)**.
